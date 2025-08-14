@@ -1,0 +1,66 @@
+.fira-sans-condensed-regular-italic {
+    font-family: "Fira Sans Condensed", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+
+header {
+    background-color: rgb(187, 243, 243);
+    padding: 5px;
+    font-family: "Fira Sans Condensed", sans-serif;
+    padding-left: 80px;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+}
+
+input{
+    height: 22px;
+    border: 0px solid;
+    border-bottom: 2.5px solid rgb(81, 163, 163);
+    margin: 0px 0px 10px 0px;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: row;
+    margin: 200px 800px 0px 100px;
+    padding: 0px 0px 30px 0px;
+    background-color: rgb(215, 255, 255);
+    border-radius: 10px;
+    border: 10px solid rgb(187, 243, 243);
+}
+
+p{
+    font-family: "Fira Sans Condensed", sans-serif;
+}
+
+.content1 {
+    padding: 20px 100px 0px 20px;
+}
+
+.titulo1 {
+    font-family: "Fira Sans Condensed", sans-serif;
+    font-size: 25px;
+}
+
+.content2 {
+    padding: 20px 20px 0px 0px;
+}
+
+.titulo2 {
+    font-family: "Fira Sans Condensed", sans-serif;
+    font-size: 25px;
+}
+
+#button {
+    margin: 30px 11px 00px 100px;
+    padding: 3px;
+    border: 5px solid  rgb(82, 167, 167);
+    background-color:  rgb(81, 163, 163);
+    color:  rgb(187, 243, 243);
+}

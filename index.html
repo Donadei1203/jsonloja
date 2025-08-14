@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Roupa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:ital@1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1 id="loja">Loja de Roupa</h1>
+    </header>
+    <main>
+
+        <div class="container">
+            <div class="content1">
+                <p class="titulo1"> Cadastro</p>
+                <input id="nome" placeholder="Nome">
+                <input id="sobrenome"  placeholder="Sobrenome">
+                <input id="rg" placeholder="RG">
+                <input id="cpf" placeholder="CPF">
+                <input id="nacionalidade" placeholder="Nacionalidade">
+                <input id="naturalidade" placeholder="Naturalidade">
+                <input id="altura" placeholder="Altura">
+                <input id="peso" placeholder="Peso">
+                <p>Data de Nascimento</p>
+                <input id="data" type="date">
+                <br>
+            </div>
+            
+            
+            <div class="content2">
+                <p class="titulo2"> Endereço</p>
+                <input id="cep" placeholder="CEP">
+                <input id="estado" placeholder="Estado" readonly>
+                <input id="cidade" placeholder="Cidade" readonly>
+                <input id="rua" placeholder="Rua" readonly>
+                <input id="numero" type="number" placeholder="Número da Casa">
+                <input id="ddd" placeholder="DDD" readonly>
+                <br>
+                <input type="text" id="comp" placeholder="Complemento ex: Bl. 1 & Ap. 1">
+                <button id="button" onclick=formatarForm()>Cadastrar</button>
+            </div>
+        </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
